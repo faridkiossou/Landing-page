@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Contact Business</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ====== RESET ====== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ====== BACKGROUND ====== */
+body {
+    height: 100vh;
+    background: linear-gradient(270deg, #0b8457, #25D366, #0b8457);
+    background-size: 600% 600%;
+    animation: bgMove 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ====== ANIMATION BACKGROUND ====== */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ====== CARD ====== */
+.card {
+    background: white;
+    width: 90%;
+    max-width: 360px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ====== FLOAT EFFECT ====== */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #0b8457;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* WhatsApp */
+.whatsapp {
+    background: #25D366;
+    color: white;
+    box-shadow: 0 10px 20px rgba(37,211,102,0.4);
+    animation: pulse 2s infinite;
+}
+
+/* Email */
+.email {
+    background: linear-gradient(135deg, #007BFF, #00c6ff);
+    color: white;
+    box-shadow: 0 10px 20px rgba(0,123,255,0.4);
+}
+
+/* Hover */
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* Pulse WhatsApp */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.6); }
+    70% { box-shadow: 0 0 0 15px rgba(37,211,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+}
+
+/* Footer text */
+.footer {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #999;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Contactez nous</h1>
+    <p>Réponse rapide & service professionnel</p>
+
+    <a class="btn whatsapp" 
+       href="https://wa.me/2290192953506?text=Bonjour%20je%20vous%20contacte%20depuis%20Facebook" 
+       target="_blank">
+        💬 WhatsApp 
+    </a>
+
+    <a class="btn email" href="mailto:faridkiossou@gmail.com">
+        📧 Envoyer un mail
+    </a>
+
+    <div class="footer">
+        Disponible 7j/7
+    </div>
+</div>
+
+</body>
+</html>
